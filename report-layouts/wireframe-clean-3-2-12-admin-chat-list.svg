@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="860" viewBox="0 0 300 860">
+  <rect width="300" height="860" fill="#ffffff"/>
+  <rect x="30" y="16" width="240" height="820" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+
+  <!-- drawer header -->
+  <rect x="30" y="16" width="240" height="64" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <line x1="50" y1="42" x2="70" y2="42" stroke="#111111" stroke-width="2"/>
+  <line x1="50" y1="50" x2="70" y2="50" stroke="#111111" stroke-width="2"/>
+  <line x1="50" y1="58" x2="70" y2="58" stroke="#111111" stroke-width="2"/>
+  <rect x="92" y="40" width="74" height="20" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+
+  <!-- realtime banner -->
+  <rect x="30" y="80" width="240" height="34" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <circle cx="52" cy="97" r="5" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <line x1="68" y1="97" x2="168" y2="97" stroke="#111111" stroke-width="1"/>
+
+  <!-- title -->
+  <circle cx="60" cy="142" r="10" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <rect x="82" y="132" width="138" height="22" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+
+  <!-- chat rows -->
+  <rect x="48" y="190" width="204" height="76" rx="12" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <rect x="68" y="210" width="34" height="34" rx="8" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <line x1="122" y1="214" x2="178" y2="214" stroke="#111111" stroke-width="2"/>
+  <line x1="122" y1="238" x2="206" y2="238" stroke="#111111" stroke-width="1"/>
+  <polyline points="230,220 238,228 230,236" fill="none" stroke="#111111" stroke-width="1"/>
+
+  <rect x="48" y="292" width="204" height="76" rx="12" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <rect x="68" y="312" width="34" height="34" rx="8" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <line x1="122" y1="316" x2="178" y2="316" stroke="#111111" stroke-width="2"/>
+  <line x1="122" y1="340" x2="206" y2="340" stroke="#111111" stroke-width="1"/>
+  <polyline points="230,322 238,330 230,338" fill="none" stroke="#111111" stroke-width="1"/>
+
+  <rect x="48" y="394" width="204" height="76" rx="12" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <rect x="68" y="414" width="34" height="34" rx="8" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <line x1="122" y1="418" x2="178" y2="418" stroke="#111111" stroke-width="2"/>
+  <line x1="122" y1="442" x2="206" y2="442" stroke="#111111" stroke-width="1"/>
+  <polyline points="230,424 238,432 230,440" fill="none" stroke="#111111" stroke-width="1"/>
+
+  <rect x="48" y="496" width="204" height="76" rx="12" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <rect x="68" y="516" width="34" height="34" rx="8" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <line x1="122" y1="520" x2="178" y2="520" stroke="#111111" stroke-width="2"/>
+  <line x1="122" y1="544" x2="206" y2="544" stroke="#111111" stroke-width="1"/>
+  <polyline points="230,526 238,534 230,542" fill="none" stroke="#111111" stroke-width="1"/>
+</svg>

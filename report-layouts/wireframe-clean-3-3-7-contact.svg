@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="680" viewBox="0 0 300 680">
+  <rect width="300" height="680" fill="white"/>
+  <rect x="30" y="16" width="240" height="640" fill="none" stroke="black" stroke-width="1.4"/>
+
+  <!-- Page title -->
+  <line x1="72" y1="42" x2="228" y2="42" stroke="black" stroke-width="2"/>
+  <line x1="98" y1="62" x2="202" y2="62" stroke="black" stroke-width="1"/>
+
+  <!-- 4 contact information boxes -->
+  <rect x="48" y="82" width="88" height="62" rx="6" fill="none" stroke="black" stroke-width="1.2"/>
+  <circle cx="92" cy="102" r="10" fill="none" stroke="black" stroke-width="1"/>
+  <line x1="70" y1="124" x2="114" y2="124" stroke="black" stroke-width="1.4"/>
+  <line x1="76" y1="136" x2="108" y2="136" stroke="black" stroke-width="1"/>
+
+  <rect x="164" y="82" width="88" height="62" rx="6" fill="none" stroke="black" stroke-width="1.2"/>
+  <circle cx="208" cy="102" r="10" fill="none" stroke="black" stroke-width="1"/>
+  <line x1="186" y1="124" x2="230" y2="124" stroke="black" stroke-width="1.4"/>
+  <line x1="182" y1="136" x2="234" y2="136" stroke="black" stroke-width="1"/>
+
+  <rect x="48" y="154" width="88" height="62" rx="6" fill="none" stroke="black" stroke-width="1.2"/>
+  <circle cx="92" cy="174" r="10" fill="none" stroke="black" stroke-width="1"/>
+  <line x1="70" y1="196" x2="114" y2="196" stroke="black" stroke-width="1.4"/>
+  <line x1="76" y1="208" x2="108" y2="208" stroke="black" stroke-width="1"/>
+
+  <rect x="164" y="154" width="88" height="62" rx="6" fill="none" stroke="black" stroke-width="1.2"/>
+  <circle cx="208" cy="174" r="10" fill="none" stroke="black" stroke-width="1"/>
+  <line x1="186" y1="196" x2="230" y2="196" stroke="black" stroke-width="1.4"/>
+  <line x1="182" y1="208" x2="234" y2="208" stroke="black" stroke-width="1"/>
+
+  <!-- Branch address card -->
+  <rect x="48" y="236" width="204" height="184" rx="8" fill="none" stroke="black" stroke-width="1.2"/>
+  <line x1="64" y1="258" x2="168" y2="258" stroke="black" stroke-width="1.6"/>
+  <rect x="64" y="274" width="78" height="22" rx="11" fill="none" stroke="black" stroke-width="1.2"/>
+  <rect x="158" y="274" width="78" height="22" rx="11" fill="none" stroke="black" stroke-width="1.2"/>
+  <circle cx="68" cy="318" r="4" fill="none" stroke="black" stroke-width="1"/>
+  <line x1="80" y1="310" x2="224" y2="310" stroke="black" stroke-width="1"/>
+  <line x1="80" y1="326" x2="196" y2="326" stroke="black" stroke-width="1"/>
+
+  <!-- Map area -->
+  <rect x="64" y="342" width="172" height="46" fill="none" stroke="black" stroke-width="1"/>
+  <line x1="64" y1="358" x2="236" y2="358" stroke="black" stroke-width="0.8"/>
+  <line x1="64" y1="374" x2="236" y2="374" stroke="black" stroke-width="0.8"/>
+  <line x1="100" y1="342" x2="100" y2="388" stroke="black" stroke-width="0.8"/>
+  <line x1="150" y1="342" x2="150" y2="388" stroke="black" stroke-width="0.8"/>
+  <line x1="200" y1="342" x2="200" y2="388" stroke="black" stroke-width="0.8"/>
+  <circle cx="150" cy="366" r="4" fill="none" stroke="black" stroke-width="1"/>
+  <rect x="64" y="398" width="172" height="14" rx="7" fill="none" stroke="black" stroke-width="1.2"/>
+
+  <!-- Contact form card -->
+  <rect x="48" y="438" width="204" height="194" rx="8" fill="none" stroke="black" stroke-width="1.2"/>
+  <line x1="64" y1="460" x2="178" y2="460" stroke="black" stroke-width="1.6"/>
+  <line x1="64" y1="480" x2="214" y2="480" stroke="black" stroke-width="1"/>
+  <line x1="64" y1="494" x2="182" y2="494" stroke="black" stroke-width="1"/>
+  <rect x="64" y="512" width="172" height="22" rx="5" fill="none" stroke="black" stroke-width="1"/>
+  <rect x="64" y="542" width="172" height="22" rx="5" fill="none" stroke="black" stroke-width="1"/>
+  <rect x="64" y="572" width="172" height="34" rx="5" fill="none" stroke="black" stroke-width="1"/>
+
+  <!-- Confirm button -->
+  <rect x="64" y="616" width="172" height="14" rx="7" fill="none" stroke="black" stroke-width="1.4"/>
+</svg>

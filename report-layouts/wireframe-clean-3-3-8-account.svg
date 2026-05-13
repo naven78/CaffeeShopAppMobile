@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="620" viewBox="0 0 300 620">
+  <rect width="300" height="620" fill="white"/>
+  <rect x="30" y="16" width="240" height="580" fill="none" stroke="black" stroke-width="1.4"/>
+
+  <!-- Profile header -->
+  <rect x="48" y="38" width="204" height="80" rx="8" fill="none" stroke="black" stroke-width="1.2"/>
+  <rect x="48" y="38" width="204" height="34" fill="none" stroke="black" stroke-width="1"/>
+  <circle cx="88" cy="88" r="24" fill="none" stroke="black" stroke-width="1.2"/>
+  <line x1="128" y1="82" x2="178" y2="82" stroke="black" stroke-width="2"/>
+  <rect x="128" y="96" width="70" height="18" rx="9" fill="none" stroke="black" stroke-width="1"/>
+
+  <!-- Account info -->
+  <rect x="48" y="144" width="204" height="166" rx="8" fill="none" stroke="black" stroke-width="1.2"/>
+  <line x1="64" y1="166" x2="164" y2="166" stroke="black" stroke-width="1.6"/>
+  <rect x="64" y="184" width="172" height="24" rx="5" fill="none" stroke="black" stroke-width="1"/>
+  <rect x="64" y="220" width="172" height="24" rx="5" fill="none" stroke="black" stroke-width="1"/>
+  <rect x="64" y="256" width="172" height="24" rx="5" fill="none" stroke="black" stroke-width="1"/>
+
+  <!-- Change password -->
+  <rect x="48" y="334" width="204" height="150" rx="8" fill="none" stroke="black" stroke-width="1.2"/>
+  <line x1="64" y1="356" x2="152" y2="356" stroke="black" stroke-width="1.6"/>
+  <rect x="64" y="376" width="172" height="24" rx="5" fill="none" stroke="black" stroke-width="1"/>
+  <rect x="64" y="412" width="172" height="24" rx="5" fill="none" stroke="black" stroke-width="1"/>
+  <rect x="64" y="448" width="172" height="22" rx="11" fill="none" stroke="black" stroke-width="1.2"/>
+
+  <!-- Logout -->
+  <rect x="48" y="510" width="204" height="60" rx="8" fill="none" stroke="black" stroke-width="1.2"/>
+  <line x1="64" y1="532" x2="156" y2="532" stroke="black" stroke-width="1.6"/>
+  <rect x="184" y="524" width="52" height="26" rx="13" fill="none" stroke="black" stroke-width="1.2"/>
+</svg>

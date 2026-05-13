@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="860" viewBox="0 0 300 860">
+  <rect width="300" height="860" fill="#ffffff"/>
+  <rect x="30" y="16" width="240" height="820" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+
+  <!-- drawer header -->
+  <rect x="30" y="16" width="240" height="64" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <line x1="50" y1="42" x2="70" y2="42" stroke="#111111" stroke-width="2"/>
+  <line x1="50" y1="50" x2="70" y2="50" stroke="#111111" stroke-width="2"/>
+  <line x1="50" y1="58" x2="70" y2="58" stroke="#111111" stroke-width="2"/>
+  <rect x="92" y="40" width="60" height="20" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+
+  <!-- title -->
+  <rect x="48" y="112" width="140" height="26" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <rect x="48" y="154" width="170" height="14" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+
+  <!-- filters -->
+  <rect x="48" y="204" width="54" height="28" rx="14" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <rect x="116" y="204" width="54" height="28" rx="14" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <rect x="184" y="204" width="54" height="28" rx="14" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+
+  <!-- contact card -->
+  <rect x="48" y="266" width="204" height="260" rx="12" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <rect x="64" y="266" width="6" height="260" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+
+  <rect x="82" y="294" width="34" height="34" rx="8" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <line x1="128" y1="296" x2="206" y2="296" stroke="#111111" stroke-width="2"/>
+  <rect x="218" y="302" width="20" height="14" rx="7" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <line x1="128" y1="322" x2="194" y2="322" stroke="#111111" stroke-width="1"/>
+
+  <line x1="82" y1="362" x2="214" y2="362" stroke="#111111" stroke-width="1"/>
+  <line x1="82" y1="390" x2="188" y2="390" stroke="#111111" stroke-width="1"/>
+  <line x1="82" y1="418" x2="206" y2="418" stroke="#111111" stroke-width="1"/>
+  <line x1="82" y1="462" x2="132" y2="462" stroke="#111111" stroke-width="1.4"/>
+
+  <!-- action buttons inside card -->
+  <rect x="82" y="486" width="56" height="28" rx="14" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <rect x="154" y="486" width="44" height="28" rx="14" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+</svg>

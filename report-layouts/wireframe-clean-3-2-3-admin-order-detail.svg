@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="860" viewBox="0 0 300 860">
+  <rect width="300" height="860" fill="#ffffff"/>
+  <rect x="30" y="16" width="240" height="820" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+
+  <!-- dimmed background -->
+  <rect x="30" y="16" width="240" height="160" fill="#ffffff" stroke="#111111" stroke-width="1" stroke-dasharray="5 5"/>
+  <rect x="48" y="48" width="122" height="22" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <rect x="204" y="48" width="48" height="36" rx="8" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+
+  <!-- detail modal -->
+  <rect x="30" y="150" width="240" height="686" rx="20" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <rect x="52" y="190" width="108" height="28" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <circle cx="232" cy="202" r="15" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <line x1="226" y1="196" x2="238" y2="208" stroke="#111111" stroke-width="1"/>
+  <line x1="238" y1="196" x2="226" y2="208" stroke="#111111" stroke-width="1"/>
+  <line x1="30" y1="242" x2="270" y2="242" stroke="#111111" stroke-width="1"/>
+
+  <!-- customer info -->
+  <rect x="52" y="282" width="142" height="22" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <line x1="52" y1="330" x2="236" y2="330" stroke="#111111" stroke-width="1"/>
+  <line x1="52" y1="354" x2="214" y2="354" stroke="#111111" stroke-width="1"/>
+  <line x1="52" y1="388" x2="142" y2="388" stroke="#111111" stroke-width="1"/>
+  <line x1="52" y1="424" x2="236" y2="424" stroke="#111111" stroke-width="1"/>
+  <line x1="52" y1="448" x2="212" y2="448" stroke="#111111" stroke-width="1"/>
+
+  <!-- item detail -->
+  <rect x="52" y="504" width="98" height="22" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <line x1="52" y1="570" x2="154" y2="570" stroke="#111111" stroke-width="1"/>
+  <line x1="52" y1="596" x2="166" y2="596" stroke="#111111" stroke-width="1"/>
+  <rect x="188" y="566" width="28" height="22" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <line x1="220" y1="578" x2="248" y2="578" stroke="#111111" stroke-width="2"/>
+  <line x1="52" y1="628" x2="248" y2="628" stroke="#111111" stroke-width="1"/>
+
+  <!-- bottom total -->
+  <line x1="30" y1="744" x2="270" y2="744" stroke="#111111" stroke-width="1"/>
+  <rect x="52" y="782" width="88" height="24" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <rect x="178" y="774" width="70" height="34" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+</svg>

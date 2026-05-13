@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="620" viewBox="0 0 300 620">
+  <rect width="300" height="620" fill="white"/>
+  <rect x="30" y="16" width="240" height="580" fill="none" stroke="black" stroke-width="1.4"/>
+
+  <!-- Chat header -->
+  <rect x="30" y="16" width="240" height="78" fill="none" stroke="black" stroke-width="1.2"/>
+  <circle cx="66" cy="54" r="18" fill="none" stroke="black" stroke-width="1"/>
+  <line x1="98" y1="46" x2="204" y2="46" stroke="black" stroke-width="2"/>
+  <line x1="98" y1="68" x2="174" y2="68" stroke="black" stroke-width="1"/>
+  <circle cx="234" cy="54" r="5" fill="none" stroke="black" stroke-width="1"/>
+
+  <!-- Notice -->
+  <rect x="48" y="116" width="204" height="36" rx="8" fill="none" stroke="black" stroke-width="1"/>
+  <circle cx="66" cy="134" r="5" fill="none" stroke="black" stroke-width="1"/>
+  <line x1="84" y1="134" x2="224" y2="134" stroke="black" stroke-width="1"/>
+
+  <!-- Messages -->
+  <rect x="206" y="184" width="46" height="38" rx="10" fill="none" stroke="black" stroke-width="1.2"/>
+  <line x1="218" y1="202" x2="240" y2="202" stroke="black" stroke-width="1"/>
+
+  <rect x="48" y="246" width="48" height="34" rx="8" fill="none" stroke="black" stroke-width="1.2"/>
+  <line x1="60" y1="262" x2="84" y2="262" stroke="black" stroke-width="1"/>
+
+  <rect x="48" y="304" width="60" height="34" rx="8" fill="none" stroke="black" stroke-width="1.2"/>
+  <line x1="60" y1="320" x2="96" y2="320" stroke="black" stroke-width="1"/>
+
+  <rect x="200" y="366" width="52" height="38" rx="10" fill="none" stroke="black" stroke-width="1.2"/>
+  <line x1="214" y1="384" x2="240" y2="384" stroke="black" stroke-width="1"/>
+
+  <rect x="48" y="430" width="48" height="34" rx="8" fill="none" stroke="black" stroke-width="1.2"/>
+  <line x1="60" y1="446" x2="84" y2="446" stroke="black" stroke-width="1"/>
+
+  <!-- Input -->
+  <line x1="30" y1="510" x2="270" y2="510" stroke="black" stroke-width="1"/>
+  <rect x="48" y="530" width="158" height="34" rx="17" fill="none" stroke="black" stroke-width="1.2"/>
+  <circle cx="230" cy="547" r="18" fill="none" stroke="black" stroke-width="1.2"/>
+  <line x1="224" y1="541" x2="238" y2="547" stroke="black" stroke-width="1"/>
+  <line x1="224" y1="553" x2="238" y2="547" stroke="black" stroke-width="1"/>
+</svg>

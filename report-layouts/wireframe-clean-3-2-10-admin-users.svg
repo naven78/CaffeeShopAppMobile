@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="860" viewBox="0 0 300 860">
+  <rect width="300" height="860" fill="#ffffff"/>
+  <rect x="30" y="16" width="240" height="820" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+
+  <!-- drawer header -->
+  <rect x="30" y="16" width="240" height="64" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <line x1="50" y1="42" x2="70" y2="42" stroke="#111111" stroke-width="2"/>
+  <line x1="50" y1="50" x2="70" y2="50" stroke="#111111" stroke-width="2"/>
+  <line x1="50" y1="58" x2="70" y2="58" stroke="#111111" stroke-width="2"/>
+  <rect x="92" y="40" width="74" height="20" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+
+  <!-- title and refresh -->
+  <rect x="48" y="112" width="130" height="24" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <rect x="48" y="148" width="92" height="14" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <rect x="216" y="104" width="36" height="36" rx="8" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+
+  <!-- stats -->
+  <rect x="48" y="190" width="92" height="72" rx="10" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <rect x="160" y="190" width="92" height="72" rx="10" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <line x1="72" y1="218" x2="102" y2="218" stroke="#111111" stroke-width="2"/>
+  <line x1="72" y1="242" x2="122" y2="242" stroke="#111111" stroke-width="1"/>
+  <line x1="184" y1="218" x2="214" y2="218" stroke="#111111" stroke-width="2"/>
+  <line x1="184" y1="242" x2="224" y2="242" stroke="#111111" stroke-width="1"/>
+
+  <!-- account card 1 -->
+  <rect x="48" y="298" width="204" height="120" rx="10" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <circle cx="82" cy="330" r="20" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <line x1="118" y1="318" x2="176" y2="318" stroke="#111111" stroke-width="2"/>
+  <rect x="118" y="338" width="46" height="20" rx="8" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <line x1="66" y1="376" x2="232" y2="376" stroke="#111111" stroke-width="1"/>
+  <rect x="66" y="390" width="48" height="20" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <rect x="126" y="390" width="48" height="20" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <rect x="186" y="390" width="48" height="20" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+
+  <!-- account card 2 -->
+  <rect x="48" y="450" width="204" height="120" rx="10" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <circle cx="82" cy="482" r="20" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <line x1="118" y1="470" x2="176" y2="470" stroke="#111111" stroke-width="2"/>
+  <rect x="118" y="490" width="46" height="20" rx="8" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <line x1="66" y1="528" x2="232" y2="528" stroke="#111111" stroke-width="1"/>
+  <rect x="66" y="542" width="48" height="20" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <rect x="126" y="542" width="48" height="20" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <rect x="186" y="542" width="48" height="20" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+
+  <!-- account card 3 -->
+  <rect x="48" y="602" width="204" height="120" rx="10" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <circle cx="82" cy="634" r="20" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <line x1="118" y1="622" x2="176" y2="622" stroke="#111111" stroke-width="2"/>
+  <rect x="118" y="642" width="46" height="20" rx="8" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <line x1="66" y1="680" x2="232" y2="680" stroke="#111111" stroke-width="1"/>
+  <rect x="66" y="694" width="48" height="20" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <rect x="126" y="694" width="48" height="20" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <rect x="186" y="694" width="48" height="20" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+
+  <!-- account card partial -->
+  <rect x="48" y="754" width="204" height="58" rx="10" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <circle cx="82" cy="786" r="20" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+  <line x1="118" y1="774" x2="176" y2="774" stroke="#111111" stroke-width="2"/>
+  <rect x="118" y="794" width="46" height="14" rx="7" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+</svg>
